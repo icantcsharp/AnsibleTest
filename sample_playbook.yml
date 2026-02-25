@@ -1,0 +1,10 @@
+- hosts: all
+  collections:
+    - arubanetworks.aoscx
+  gather_facts: False
+  tasks:
+    - name: Create VLAN 300 with description and name
+      aoscx_vlan:
+        vlan_id: 350
+        name: VoIP_Zoom
+        description: Zoom VoIP Hardware VLAN
